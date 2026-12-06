@@ -1,0 +1,34 @@
+/* THE KEEPER'S LAST LIGHT — dusk in the study: warm wood, brass and lamplight.
+   The stage is a fixed 1280x720 area; main.js scales it to the window. The
+   scene is a canvas; the rest is CSS. No web fonts, no images: every visual
+   is CSS, canvas and text, so the game loads with no network. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #14100c;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #f2e6c9;
+}
+
+#stage {
+  position: relative;
+  width: 1280px;
+  height: 720px;
+  margin: 0 auto;
+  background: #3a2f28;
+  overflow: hidden;
+  transform-origin: top center;
+  user-select: none;
+}
+
+#game {
+  display: block;
+  width: 1280px;
+  height: 720px;
+  touch-action: none;
+}
+
+.hidden { display: none !important; }
